@@ -1,0 +1,361 @@
+Order_ID,Order_Date,Month,Quarter,Region,City,Category,Product,Sales_Channel,Customer_Segment,Units_Sold,Unit_Price,Discount_Pct,Gross_Sales,Discount_Amount,Net_Revenue,Unit_Cost,Total_Cost,Profit,Profit_Margin_Pct
+ORD-0001,2025-01-02,2025-01,Q1,Greater Cairo,Giza,Home & Kitchen,Blender Pro,Online Store,Small Business,4,78.0,0.1,312,31.2,280.8,43.0,172,108.8,38.75
+ORD-0002,2025-01-06,2025-01,Q1,Canal & Upper Egypt,Luxor,Home & Kitchen,Vacuum Cleaner,Online Store,Consumer,2,195.0,0.0,390,0.0,390.0,115.0,230,160.0,41.03
+ORD-0003,2025-01-07,2025-01,Q1,Alexandria,Alexandria,Accessories,Laptop Backpack,Online Store,Consumer,4,68.0,0.0,272,0.0,272.0,36.0,144,128.0,47.06
+ORD-0004,2025-01-07,2025-01,Q1,Greater Cairo,Giza,Office Supplies,Notebook Bundle,Online Store,Small Business,5,24.0,0.1,120,12.0,108.0,11.0,55,53.0,49.07
+ORD-0005,2025-01-08,2025-01,Q1,Greater Cairo,Cairo,Accessories,Insulated Bottle,Retail Branch,Small Business,5,28.0,0.0,140,0.0,140.0,13.0,65,75.0,53.57
+ORD-0006,2025-01-09,2025-01,Q1,Alexandria,Alexandria,Electronics,Laptop Stand,Mobile App,Corporate,3,45.0,0.0,135,0.0,135.0,24.0,72,63.0,46.67
+ORD-0007,2025-01-10,2025-01,Q1,Delta,Tanta,Accessories,Insulated Bottle,Mobile App,Consumer,2,28.0,0.0,56,0.0,56.0,13.0,26,30.0,53.57
+ORD-0008,2025-01-11,2025-01,Q1,Canal & Upper Egypt,Asyut,Electronics,Wireless Mouse,Online Store,Small Business,2,32.0,0.05,64,3.2,60.8,16.0,32,28.8,47.37
+ORD-0009,2025-01-11,2025-01,Q1,Greater Cairo,Giza,Electronics,Wireless Mouse,Mobile App,Consumer,3,32.0,0.0,96,0.0,96.0,16.0,48,48.0,50.0
+ORD-0010,2025-01-12,2025-01,Q1,Alexandria,Alexandria,Accessories,Phone Tripod,Online Store,Consumer,3,38.0,0.05,114,5.7,108.3,18.0,54,54.3,50.14
+ORD-0011,2025-01-12,2025-01,Q1,Alexandria,Alexandria,Electronics,USB-C Hub,Retail Branch,Consumer,4,55.0,0.1,220,22.0,198.0,29.0,116,82.0,41.41
+ORD-0012,2025-01-12,2025-01,Q1,Alexandria,Alexandria,Accessories,Phone Tripod,Online Store,Consumer,3,38.0,0.0,114,0.0,114.0,18.0,54,60.0,52.63
+ORD-0013,2025-01-15,2025-01,Q1,Greater Cairo,Giza,Electronics,Laptop Stand,Online Store,Consumer,2,45.0,0.05,90,4.5,85.5,24.0,48,37.5,43.86
+ORD-0014,2025-01-16,2025-01,Q1,Canal & Upper Egypt,Luxor,Office Supplies,Notebook Bundle,Retail Branch,Consumer,2,24.0,0.0,48,0.0,48.0,11.0,22,26.0,54.17
+ORD-0015,2025-01-17,2025-01,Q1,Alexandria,Alexandria,Accessories,Insulated Bottle,Online Store,Consumer,4,28.0,0.0,112,0.0,112.0,13.0,52,60.0,53.57
+ORD-0016,2025-01-18,2025-01,Q1,Canal & Upper Egypt,Suez,Office Supplies,Notebook Bundle,Mobile App,Corporate,10,24.0,0.0,240,0.0,240.0,11.0,110,130.0,54.17
+ORD-0017,2025-01-20,2025-01,Q1,Greater Cairo,Giza,Electronics,Laptop Stand,Mobile App,Consumer,3,45.0,0.0,135,0.0,135.0,24.0,72,63.0,46.67
+ORD-0018,2025-01-21,2025-01,Q1,Greater Cairo,Giza,Home & Kitchen,Vacuum Cleaner,Online Store,Consumer,2,195.0,0.1,390,39.0,351.0,115.0,230,121.0,34.47
+ORD-0019,2025-01-22,2025-01,Q1,Greater Cairo,Cairo,Electronics,Mechanical Keyboard,Retail Branch,Consumer,2,89.0,0.05,178,8.9,169.1,48.0,96,73.1,43.23
+ORD-0020,2025-01-25,2025-01,Q1,Greater Cairo,Cairo,Accessories,Laptop Backpack,Online Store,Consumer,4,68.0,0.0,272,0.0,272.0,36.0,144,128.0,47.06
+ORD-0021,2025-01-26,2025-01,Q1,Canal & Upper Egypt,Luxor,Office Supplies,Notebook Bundle,Retail Branch,Small Business,5,24.0,0.1,120,12.0,108.0,11.0,55,53.0,49.07
+ORD-0022,2025-01-27,2025-01,Q1,Greater Cairo,Cairo,Electronics,Laptop Stand,Mobile App,Consumer,4,45.0,0.0,180,0.0,180.0,24.0,96,84.0,46.67
+ORD-0023,2025-01-28,2025-01,Q1,Delta,Mansoura,Office Supplies,Ergonomic Chair,Retail Branch,Consumer,3,260.0,0.1,780,78.0,702.0,155.0,465,237.0,33.76
+ORD-0024,2025-01-28,2025-01,Q1,Delta,Mansoura,Accessories,Laptop Backpack,Retail Branch,Consumer,2,68.0,0.1,136,13.6,122.4,36.0,72,50.4,41.18
+ORD-0025,2025-01-28,2025-01,Q1,Alexandria,Alexandria,Office Supplies,Whiteboard Set,Online Store,Small Business,3,65.0,0.0,195,0.0,195.0,34.0,102,93.0,47.69
+ORD-0026,2025-01-28,2025-01,Q1,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Mobile App,Consumer,3,145.0,0.0,435,0.0,435.0,84.0,252,183.0,42.07
+ORD-0027,2025-01-29,2025-01,Q1,Greater Cairo,Giza,Office Supplies,Whiteboard Set,Retail Branch,Small Business,5,65.0,0.1,325,32.5,292.5,34.0,170,122.5,41.88
+ORD-0028,2025-01-30,2025-01,Q1,Greater Cairo,Giza,Home & Kitchen,Coffee Maker,Mobile App,Consumer,2,110.0,0.15,220,33.0,187.0,62.0,124,63.0,33.69
+ORD-0029,2025-02-01,2025-02,Q1,Alexandria,Alexandria,Home & Kitchen,Vacuum Cleaner,Retail Branch,Consumer,1,195.0,0.0,195,0.0,195.0,115.0,115,80.0,41.03
+ORD-0030,2025-02-02,2025-02,Q1,Delta,Tanta,Electronics,Mechanical Keyboard,Retail Branch,Corporate,4,89.0,0.05,356,17.8,338.2,48.0,192,146.2,43.23
+ORD-0031,2025-02-02,2025-02,Q1,Alexandria,Alexandria,Electronics,Mechanical Keyboard,Retail Branch,Consumer,1,89.0,0.0,89,0.0,89.0,48.0,48,41.0,46.07
+ORD-0032,2025-02-02,2025-02,Q1,Delta,Tanta,Electronics,USB-C Hub,Mobile App,Consumer,3,55.0,0.15,165,24.75,140.25,29.0,87,53.25,37.97
+ORD-0033,2025-02-03,2025-02,Q1,Greater Cairo,Cairo,Electronics,USB-C Hub,Online Store,Consumer,2,55.0,0.15,110,16.5,93.5,29.0,58,35.5,37.97
+ORD-0034,2025-02-04,2025-02,Q1,Alexandria,Alexandria,Office Supplies,Ergonomic Chair,Mobile App,Consumer,3,260.0,0.15,780,117.0,663.0,155.0,465,198.0,29.86
+ORD-0035,2025-02-05,2025-02,Q1,Delta,Mansoura,Electronics,Wireless Mouse,Retail Branch,Consumer,2,32.0,0.0,64,0.0,64.0,16.0,32,32.0,50.0
+ORD-0036,2025-02-05,2025-02,Q1,Delta,Mansoura,Electronics,Wireless Mouse,Online Store,Corporate,4,32.0,0.0,128,0.0,128.0,16.0,64,64.0,50.0
+ORD-0037,2025-02-05,2025-02,Q1,Delta,Tanta,Home & Kitchen,Air Fryer,Mobile App,Consumer,3,145.0,0.05,435,21.75,413.25,84.0,252,161.25,39.02
+ORD-0038,2025-02-08,2025-02,Q1,Alexandria,Alexandria,Office Supplies,Ergonomic Chair,Online Store,Consumer,4,260.0,0.1,1040,104.0,936.0,155.0,620,316.0,33.76
+ORD-0039,2025-02-09,2025-02,Q1,Alexandria,Alexandria,Accessories,Phone Tripod,Mobile App,Consumer,2,38.0,0.0,76,0.0,76.0,18.0,36,40.0,52.63
+ORD-0040,2025-02-11,2025-02,Q1,Greater Cairo,Giza,Electronics,USB-C Hub,Online Store,Corporate,5,55.0,0.05,275,13.75,261.25,29.0,145,116.25,44.5
+ORD-0041,2025-02-13,2025-02,Q1,Greater Cairo,Cairo,Accessories,Insulated Bottle,Mobile App,Consumer,4,28.0,0.1,112,11.2,100.8,13.0,52,48.8,48.41
+ORD-0042,2025-02-14,2025-02,Q1,Greater Cairo,Cairo,Home & Kitchen,Vacuum Cleaner,Online Store,Small Business,3,195.0,0.0,585,0.0,585.0,115.0,345,240.0,41.03
+ORD-0043,2025-02-16,2025-02,Q1,Canal & Upper Egypt,Luxor,Accessories,Phone Tripod,Retail Branch,Small Business,2,38.0,0.15,76,11.4,64.6,18.0,36,28.6,44.27
+ORD-0044,2025-02-17,2025-02,Q1,Greater Cairo,Cairo,Home & Kitchen,Coffee Maker,Mobile App,Small Business,3,110.0,0.05,330,16.5,313.5,62.0,186,127.5,40.67
+ORD-0045,2025-02-17,2025-02,Q1,Alexandria,Alexandria,Electronics,USB-C Hub,Mobile App,Consumer,4,55.0,0.05,220,11.0,209.0,29.0,116,93.0,44.5
+ORD-0046,2025-02-17,2025-02,Q1,Greater Cairo,Cairo,Office Supplies,Ergonomic Chair,Online Store,Consumer,3,260.0,0.05,780,39.0,741.0,155.0,465,276.0,37.25
+ORD-0047,2025-02-18,2025-02,Q1,Greater Cairo,Cairo,Office Supplies,Whiteboard Set,Retail Branch,Consumer,3,65.0,0.0,195,0.0,195.0,34.0,102,93.0,47.69
+ORD-0048,2025-02-19,2025-02,Q1,Alexandria,Alexandria,Office Supplies,Desk Lamp,Retail Branch,Consumer,2,42.0,0.05,84,4.2,79.8,21.0,42,37.8,47.37
+ORD-0049,2025-02-20,2025-02,Q1,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Online Store,Consumer,2,145.0,0.0,290,0.0,290.0,84.0,168,122.0,42.07
+ORD-0050,2025-02-23,2025-02,Q1,Greater Cairo,Giza,Office Supplies,Desk Lamp,Mobile App,Consumer,1,42.0,0.0,42,0.0,42.0,21.0,21,21.0,50.0
+ORD-0051,2025-02-27,2025-02,Q1,Canal & Upper Egypt,Asyut,Electronics,Laptop Stand,Mobile App,Small Business,3,45.0,0.1,135,13.5,121.5,24.0,72,49.5,40.74
+ORD-0052,2025-02-27,2025-02,Q1,Greater Cairo,Giza,Office Supplies,Whiteboard Set,Retail Branch,Small Business,3,65.0,0.05,195,9.75,185.25,34.0,102,83.25,44.94
+ORD-0053,2025-02-28,2025-02,Q1,Delta,Mansoura,Office Supplies,Whiteboard Set,Online Store,Consumer,2,65.0,0.15,130,19.5,110.5,34.0,68,42.5,38.46
+ORD-0054,2025-03-02,2025-03,Q1,Greater Cairo,Giza,Accessories,Laptop Backpack,Online Store,Consumer,2,68.0,0.1,136,13.6,122.4,36.0,72,50.4,41.18
+ORD-0055,2025-03-02,2025-03,Q1,Greater Cairo,Cairo,Office Supplies,Whiteboard Set,Online Store,Consumer,3,65.0,0.05,195,9.75,185.25,34.0,102,83.25,44.94
+ORD-0056,2025-03-05,2025-03,Q1,Delta,Tanta,Office Supplies,Whiteboard Set,Online Store,Consumer,3,65.0,0.05,195,9.75,185.25,34.0,102,83.25,44.94
+ORD-0057,2025-03-05,2025-03,Q1,Greater Cairo,Giza,Electronics,Mechanical Keyboard,Retail Branch,Small Business,4,89.0,0.0,356,0.0,356.0,48.0,192,164.0,46.07
+ORD-0058,2025-03-07,2025-03,Q1,Greater Cairo,Cairo,Accessories,Cable Organizer,Mobile App,Consumer,1,19.0,0.0,19,0.0,19.0,8.0,8,11.0,57.89
+ORD-0059,2025-03-07,2025-03,Q1,Alexandria,Alexandria,Electronics,USB-C Hub,Online Store,Consumer,3,55.0,0.0,165,0.0,165.0,29.0,87,78.0,47.27
+ORD-0060,2025-03-08,2025-03,Q1,Canal & Upper Egypt,Suez,Office Supplies,Ergonomic Chair,Online Store,Corporate,8,260.0,0.0,2080,0.0,2080.0,155.0,1240,840.0,40.38
+ORD-0061,2025-03-10,2025-03,Q1,Delta,Tanta,Electronics,Laptop Stand,Retail Branch,Corporate,7,45.0,0.1,315,31.5,283.5,24.0,168,115.5,40.74
+ORD-0062,2025-03-11,2025-03,Q1,Delta,Mansoura,Office Supplies,Notebook Bundle,Retail Branch,Consumer,3,24.0,0.1,72,7.2,64.8,11.0,33,31.8,49.07
+ORD-0063,2025-03-11,2025-03,Q1,Delta,Mansoura,Home & Kitchen,Vacuum Cleaner,Mobile App,Consumer,3,195.0,0.05,585,29.25,555.75,115.0,345,210.75,37.92
+ORD-0064,2025-03-12,2025-03,Q1,Greater Cairo,Giza,Electronics,Laptop Stand,Retail Branch,Small Business,5,45.0,0.0,225,0.0,225.0,24.0,120,105.0,46.67
+ORD-0065,2025-03-12,2025-03,Q1,Greater Cairo,Giza,Accessories,Phone Tripod,Mobile App,Consumer,4,38.0,0.15,152,22.8,129.2,18.0,72,57.2,44.27
+ORD-0066,2025-03-12,2025-03,Q1,Delta,Mansoura,Accessories,Laptop Backpack,Online Store,Consumer,3,68.0,0.1,204,20.4,183.6,36.0,108,75.6,41.18
+ORD-0067,2025-03-13,2025-03,Q1,Delta,Tanta,Electronics,Mechanical Keyboard,Retail Branch,Consumer,3,89.0,0.15,267,40.05,226.95,48.0,144,82.95,36.55
+ORD-0068,2025-03-18,2025-03,Q1,Canal & Upper Egypt,Luxor,Accessories,Cable Organizer,Retail Branch,Small Business,5,19.0,0.0,95,0.0,95.0,8.0,40,55.0,57.89
+ORD-0069,2025-03-21,2025-03,Q1,Delta,Mansoura,Home & Kitchen,Air Fryer,Online Store,Consumer,1,145.0,0.05,145,7.25,137.75,84.0,84,53.75,39.02
+ORD-0070,2025-03-22,2025-03,Q1,Greater Cairo,Giza,Electronics,USB-C Hub,Retail Branch,Consumer,1,55.0,0.0,55,0.0,55.0,29.0,29,26.0,47.27
+ORD-0071,2025-03-23,2025-03,Q1,Canal & Upper Egypt,Suez,Electronics,Mechanical Keyboard,Retail Branch,Small Business,2,89.0,0.0,178,0.0,178.0,48.0,96,82.0,46.07
+ORD-0072,2025-03-23,2025-03,Q1,Delta,Mansoura,Accessories,Insulated Bottle,Retail Branch,Consumer,1,28.0,0.1,28,2.8,25.2,13.0,13,12.2,48.41
+ORD-0073,2025-03-24,2025-03,Q1,Delta,Mansoura,Electronics,Laptop Stand,Online Store,Consumer,4,45.0,0.0,180,0.0,180.0,24.0,96,84.0,46.67
+ORD-0074,2025-03-25,2025-03,Q1,Alexandria,Alexandria,Home & Kitchen,Vacuum Cleaner,Online Store,Small Business,4,195.0,0.05,780,39.0,741.0,115.0,460,281.0,37.92
+ORD-0075,2025-03-26,2025-03,Q1,Delta,Tanta,Electronics,Laptop Stand,Retail Branch,Small Business,5,45.0,0.15,225,33.75,191.25,24.0,120,71.25,37.25
+ORD-0076,2025-03-29,2025-03,Q1,Greater Cairo,Giza,Office Supplies,Ergonomic Chair,Online Store,Corporate,11,260.0,0.0,2860,0.0,2860.0,155.0,1705,1155.0,40.38
+ORD-0077,2025-03-29,2025-03,Q1,Alexandria,Alexandria,Office Supplies,Notebook Bundle,Retail Branch,Consumer,2,24.0,0.1,48,4.8,43.2,11.0,22,21.2,49.07
+ORD-0078,2025-03-31,2025-03,Q1,Alexandria,Alexandria,Electronics,Laptop Stand,Online Store,Corporate,7,45.0,0.0,315,0.0,315.0,24.0,168,147.0,46.67
+ORD-0079,2025-04-03,2025-04,Q2,Delta,Tanta,Electronics,USB-C Hub,Mobile App,Consumer,3,55.0,0.05,165,8.25,156.75,29.0,87,69.75,44.5
+ORD-0080,2025-04-04,2025-04,Q2,Alexandria,Alexandria,Electronics,Mechanical Keyboard,Online Store,Corporate,9,89.0,0.05,801,40.05,760.95,48.0,432,328.95,43.23
+ORD-0081,2025-04-04,2025-04,Q2,Delta,Mansoura,Accessories,Phone Tripod,Mobile App,Consumer,4,38.0,0.1,152,15.2,136.8,18.0,72,64.8,47.37
+ORD-0082,2025-04-06,2025-04,Q2,Alexandria,Alexandria,Home & Kitchen,Coffee Maker,Online Store,Consumer,1,110.0,0.05,110,5.5,104.5,62.0,62,42.5,40.67
+ORD-0083,2025-04-06,2025-04,Q2,Greater Cairo,Giza,Electronics,USB-C Hub,Retail Branch,Small Business,6,55.0,0.15,330,49.5,280.5,29.0,174,106.5,37.97
+ORD-0084,2025-04-06,2025-04,Q2,Alexandria,Alexandria,Office Supplies,Notebook Bundle,Retail Branch,Corporate,8,24.0,0.1,192,19.2,172.8,11.0,88,84.8,49.07
+ORD-0085,2025-04-07,2025-04,Q2,Delta,Tanta,Home & Kitchen,Blender Pro,Retail Branch,Corporate,8,78.0,0.15,624,93.6,530.4,43.0,344,186.4,35.14
+ORD-0086,2025-04-07,2025-04,Q2,Delta,Mansoura,Accessories,Cable Organizer,Mobile App,Small Business,3,19.0,0.15,57,8.55,48.45,8.0,24,24.45,50.46
+ORD-0087,2025-04-08,2025-04,Q2,Delta,Tanta,Home & Kitchen,Air Fryer,Mobile App,Consumer,4,145.0,0.0,580,0.0,580.0,84.0,336,244.0,42.07
+ORD-0088,2025-04-10,2025-04,Q2,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Mobile App,Consumer,4,145.0,0.05,580,29.0,551.0,84.0,336,215.0,39.02
+ORD-0089,2025-04-12,2025-04,Q2,Delta,Mansoura,Office Supplies,Ergonomic Chair,Retail Branch,Consumer,3,260.0,0.0,780,0.0,780.0,155.0,465,315.0,40.38
+ORD-0090,2025-04-12,2025-04,Q2,Delta,Mansoura,Electronics,Mechanical Keyboard,Online Store,Small Business,4,89.0,0.0,356,0.0,356.0,48.0,192,164.0,46.07
+ORD-0091,2025-04-13,2025-04,Q2,Alexandria,Alexandria,Accessories,Laptop Backpack,Online Store,Small Business,3,68.0,0.0,204,0.0,204.0,36.0,108,96.0,47.06
+ORD-0092,2025-04-20,2025-04,Q2,Greater Cairo,Giza,Office Supplies,Whiteboard Set,Retail Branch,Consumer,1,65.0,0.05,65,3.25,61.75,34.0,34,27.75,44.94
+ORD-0093,2025-04-22,2025-04,Q2,Delta,Tanta,Accessories,Phone Tripod,Online Store,Consumer,2,38.0,0.05,76,3.8,72.2,18.0,36,36.2,50.14
+ORD-0094,2025-04-23,2025-04,Q2,Delta,Tanta,Electronics,Wireless Mouse,Online Store,Small Business,3,32.0,0.1,96,9.6,86.4,16.0,48,38.4,44.44
+ORD-0095,2025-04-25,2025-04,Q2,Greater Cairo,Cairo,Home & Kitchen,Blender Pro,Retail Branch,Consumer,1,78.0,0.05,78,3.9,74.1,43.0,43,31.1,41.97
+ORD-0096,2025-04-26,2025-04,Q2,Delta,Tanta,Accessories,Insulated Bottle,Online Store,Consumer,3,28.0,0.0,84,0.0,84.0,13.0,39,45.0,53.57
+ORD-0097,2025-04-26,2025-04,Q2,Alexandria,Alexandria,Office Supplies,Notebook Bundle,Online Store,Consumer,4,24.0,0.15,96,14.4,81.6,11.0,44,37.6,46.08
+ORD-0098,2025-04-28,2025-04,Q2,Canal & Upper Egypt,Luxor,Accessories,Laptop Backpack,Retail Branch,Small Business,2,68.0,0.1,136,13.6,122.4,36.0,72,50.4,41.18
+ORD-0099,2025-04-28,2025-04,Q2,Greater Cairo,Giza,Accessories,Laptop Backpack,Online Store,Small Business,6,68.0,0.0,408,0.0,408.0,36.0,216,192.0,47.06
+ORD-0100,2025-04-29,2025-04,Q2,Greater Cairo,Cairo,Home & Kitchen,Air Fryer,Mobile App,Consumer,1,145.0,0.0,145,0.0,145.0,84.0,84,61.0,42.07
+ORD-0101,2025-04-30,2025-04,Q2,Canal & Upper Egypt,Luxor,Accessories,Insulated Bottle,Retail Branch,Small Business,2,28.0,0.05,56,2.8,53.2,13.0,26,27.2,51.13
+ORD-0102,2025-04-30,2025-04,Q2,Alexandria,Alexandria,Accessories,Insulated Bottle,Online Store,Corporate,11,28.0,0.1,308,30.8,277.2,13.0,143,134.2,48.41
+ORD-0103,2025-05-01,2025-05,Q2,Greater Cairo,Cairo,Electronics,Mechanical Keyboard,Retail Branch,Corporate,9,89.0,0.05,801,40.05,760.95,48.0,432,328.95,43.23
+ORD-0104,2025-05-01,2025-05,Q2,Delta,Tanta,Electronics,Wireless Mouse,Mobile App,Consumer,2,32.0,0.0,64,0.0,64.0,16.0,32,32.0,50.0
+ORD-0105,2025-05-01,2025-05,Q2,Greater Cairo,Cairo,Office Supplies,Ergonomic Chair,Online Store,Corporate,11,260.0,0.1,2860,286.0,2574.0,155.0,1705,869.0,33.76
+ORD-0106,2025-05-02,2025-05,Q2,Canal & Upper Egypt,Suez,Home & Kitchen,Vacuum Cleaner,Retail Branch,Consumer,3,195.0,0.05,585,29.25,555.75,115.0,345,210.75,37.92
+ORD-0107,2025-05-02,2025-05,Q2,Greater Cairo,Cairo,Electronics,Mechanical Keyboard,Retail Branch,Small Business,6,89.0,0.0,534,0.0,534.0,48.0,288,246.0,46.07
+ORD-0108,2025-05-02,2025-05,Q2,Greater Cairo,Cairo,Electronics,Mechanical Keyboard,Retail Branch,Small Business,2,89.0,0.1,178,17.8,160.2,48.0,96,64.2,40.07
+ORD-0109,2025-05-04,2025-05,Q2,Delta,Mansoura,Office Supplies,Desk Lamp,Retail Branch,Small Business,6,42.0,0.05,252,12.6,239.4,21.0,126,113.4,47.37
+ORD-0110,2025-05-05,2025-05,Q2,Canal & Upper Egypt,Suez,Electronics,Mechanical Keyboard,Online Store,Consumer,1,89.0,0.05,89,4.45,84.55,48.0,48,36.55,43.23
+ORD-0111,2025-05-06,2025-05,Q2,Greater Cairo,Cairo,Electronics,Laptop Stand,Retail Branch,Consumer,3,45.0,0.05,135,6.75,128.25,24.0,72,56.25,43.86
+ORD-0112,2025-05-09,2025-05,Q2,Alexandria,Alexandria,Electronics,USB-C Hub,Online Store,Consumer,4,55.0,0.1,220,22.0,198.0,29.0,116,82.0,41.41
+ORD-0113,2025-05-10,2025-05,Q2,Greater Cairo,Cairo,Accessories,Insulated Bottle,Retail Branch,Consumer,1,28.0,0.1,28,2.8,25.2,13.0,13,12.2,48.41
+ORD-0114,2025-05-12,2025-05,Q2,Alexandria,Alexandria,Office Supplies,Notebook Bundle,Online Store,Small Business,2,24.0,0.05,48,2.4,45.6,11.0,22,23.6,51.75
+ORD-0115,2025-05-13,2025-05,Q2,Canal & Upper Egypt,Luxor,Accessories,Phone Tripod,Online Store,Corporate,8,38.0,0.05,304,15.2,288.8,18.0,144,144.8,50.14
+ORD-0116,2025-05-13,2025-05,Q2,Greater Cairo,Giza,Home & Kitchen,Vacuum Cleaner,Retail Branch,Corporate,11,195.0,0.0,2145,0.0,2145.0,115.0,1265,880.0,41.03
+ORD-0117,2025-05-13,2025-05,Q2,Alexandria,Alexandria,Office Supplies,Whiteboard Set,Mobile App,Consumer,4,65.0,0.1,260,26.0,234.0,34.0,136,98.0,41.88
+ORD-0118,2025-05-14,2025-05,Q2,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Online Store,Small Business,2,145.0,0.15,290,43.5,246.5,84.0,168,78.5,31.85
+ORD-0119,2025-05-15,2025-05,Q2,Greater Cairo,Cairo,Office Supplies,Ergonomic Chair,Mobile App,Corporate,3,260.0,0.05,780,39.0,741.0,155.0,465,276.0,37.25
+ORD-0120,2025-05-17,2025-05,Q2,Greater Cairo,Giza,Office Supplies,Ergonomic Chair,Online Store,Consumer,2,260.0,0.0,520,0.0,520.0,155.0,310,210.0,40.38
+ORD-0121,2025-05-19,2025-05,Q2,Canal & Upper Egypt,Suez,Electronics,Laptop Stand,Retail Branch,Small Business,6,45.0,0.05,270,13.5,256.5,24.0,144,112.5,43.86
+ORD-0122,2025-05-20,2025-05,Q2,Canal & Upper Egypt,Suez,Accessories,Cable Organizer,Mobile App,Consumer,4,19.0,0.05,76,3.8,72.2,8.0,32,40.2,55.68
+ORD-0123,2025-05-20,2025-05,Q2,Greater Cairo,Cairo,Home & Kitchen,Blender Pro,Mobile App,Consumer,2,78.0,0.1,156,15.6,140.4,43.0,86,54.4,38.75
+ORD-0124,2025-05-20,2025-05,Q2,Alexandria,Alexandria,Office Supplies,Ergonomic Chair,Online Store,Consumer,4,260.0,0.1,1040,104.0,936.0,155.0,620,316.0,33.76
+ORD-0125,2025-05-21,2025-05,Q2,Canal & Upper Egypt,Suez,Electronics,Mechanical Keyboard,Mobile App,Consumer,1,89.0,0.0,89,0.0,89.0,48.0,48,41.0,46.07
+ORD-0126,2025-05-21,2025-05,Q2,Greater Cairo,Giza,Electronics,Laptop Stand,Online Store,Consumer,3,45.0,0.05,135,6.75,128.25,24.0,72,56.25,43.86
+ORD-0127,2025-05-21,2025-05,Q2,Greater Cairo,Cairo,Home & Kitchen,Vacuum Cleaner,Mobile App,Small Business,4,195.0,0.0,780,0.0,780.0,115.0,460,320.0,41.03
+ORD-0128,2025-05-21,2025-05,Q2,Delta,Mansoura,Office Supplies,Desk Lamp,Online Store,Small Business,5,42.0,0.05,210,10.5,199.5,21.0,105,94.5,47.37
+ORD-0129,2025-05-21,2025-05,Q2,Greater Cairo,Giza,Electronics,Wireless Mouse,Retail Branch,Consumer,1,32.0,0.0,32,0.0,32.0,16.0,16,16.0,50.0
+ORD-0130,2025-05-22,2025-05,Q2,Delta,Mansoura,Electronics,Mechanical Keyboard,Online Store,Consumer,4,89.0,0.05,356,17.8,338.2,48.0,192,146.2,43.23
+ORD-0131,2025-05-22,2025-05,Q2,Canal & Upper Egypt,Suez,Accessories,Laptop Backpack,Online Store,Consumer,4,68.0,0.1,272,27.2,244.8,36.0,144,100.8,41.18
+ORD-0132,2025-05-23,2025-05,Q2,Alexandria,Alexandria,Electronics,Wireless Mouse,Mobile App,Corporate,4,32.0,0.0,128,0.0,128.0,16.0,64,64.0,50.0
+ORD-0133,2025-05-23,2025-05,Q2,Delta,Mansoura,Electronics,USB-C Hub,Mobile App,Consumer,1,55.0,0.0,55,0.0,55.0,29.0,29,26.0,47.27
+ORD-0134,2025-05-27,2025-05,Q2,Greater Cairo,Cairo,Accessories,Cable Organizer,Retail Branch,Consumer,3,19.0,0.0,57,0.0,57.0,8.0,24,33.0,57.89
+ORD-0135,2025-05-27,2025-05,Q2,Greater Cairo,Cairo,Electronics,USB-C Hub,Retail Branch,Consumer,4,55.0,0.05,220,11.0,209.0,29.0,116,93.0,44.5
+ORD-0136,2025-05-28,2025-05,Q2,Greater Cairo,Giza,Accessories,Insulated Bottle,Online Store,Consumer,1,28.0,0.1,28,2.8,25.2,13.0,13,12.2,48.41
+ORD-0137,2025-05-29,2025-05,Q2,Greater Cairo,Cairo,Home & Kitchen,Air Fryer,Online Store,Consumer,1,145.0,0.0,145,0.0,145.0,84.0,84,61.0,42.07
+ORD-0138,2025-05-30,2025-05,Q2,Delta,Mansoura,Home & Kitchen,Coffee Maker,Mobile App,Consumer,3,110.0,0.1,330,33.0,297.0,62.0,186,111.0,37.37
+ORD-0139,2025-05-31,2025-05,Q2,Greater Cairo,Giza,Electronics,USB-C Hub,Mobile App,Consumer,3,55.0,0.1,165,16.5,148.5,29.0,87,61.5,41.41
+ORD-0140,2025-06-01,2025-06,Q2,Greater Cairo,Cairo,Electronics,Laptop Stand,Online Store,Consumer,2,45.0,0.15,90,13.5,76.5,24.0,48,28.5,37.25
+ORD-0141,2025-06-02,2025-06,Q2,Greater Cairo,Cairo,Office Supplies,Desk Lamp,Online Store,Small Business,3,42.0,0.15,126,18.9,107.1,21.0,63,44.1,41.18
+ORD-0142,2025-06-02,2025-06,Q2,Alexandria,Alexandria,Accessories,Insulated Bottle,Online Store,Consumer,3,28.0,0.1,84,8.4,75.6,13.0,39,36.6,48.41
+ORD-0143,2025-06-03,2025-06,Q2,Greater Cairo,Cairo,Electronics,Wireless Mouse,Retail Branch,Consumer,1,32.0,0.15,32,4.8,27.2,16.0,16,11.2,41.18
+ORD-0144,2025-06-03,2025-06,Q2,Greater Cairo,Giza,Home & Kitchen,Blender Pro,Online Store,Small Business,4,78.0,0.0,312,0.0,312.0,43.0,172,140.0,44.87
+ORD-0145,2025-06-03,2025-06,Q2,Greater Cairo,Cairo,Electronics,USB-C Hub,Retail Branch,Small Business,6,55.0,0.1,330,33.0,297.0,29.0,174,123.0,41.41
+ORD-0146,2025-06-06,2025-06,Q2,Alexandria,Alexandria,Accessories,Cable Organizer,Mobile App,Small Business,6,19.0,0.15,114,17.1,96.9,8.0,48,48.9,50.46
+ORD-0147,2025-06-07,2025-06,Q2,Alexandria,Alexandria,Accessories,Phone Tripod,Online Store,Corporate,7,38.0,0.0,266,0.0,266.0,18.0,126,140.0,52.63
+ORD-0148,2025-06-09,2025-06,Q2,Greater Cairo,Giza,Accessories,Insulated Bottle,Retail Branch,Consumer,2,28.0,0.0,56,0.0,56.0,13.0,26,30.0,53.57
+ORD-0149,2025-06-09,2025-06,Q2,Alexandria,Alexandria,Electronics,Laptop Stand,Online Store,Consumer,1,45.0,0.0,45,0.0,45.0,24.0,24,21.0,46.67
+ORD-0150,2025-06-11,2025-06,Q2,Greater Cairo,Cairo,Electronics,Wireless Mouse,Retail Branch,Consumer,4,32.0,0.05,128,6.4,121.6,16.0,64,57.6,47.37
+ORD-0151,2025-06-13,2025-06,Q2,Greater Cairo,Giza,Accessories,Laptop Backpack,Online Store,Consumer,1,68.0,0.1,68,6.8,61.2,36.0,36,25.2,41.18
+ORD-0152,2025-06-14,2025-06,Q2,Canal & Upper Egypt,Luxor,Accessories,Phone Tripod,Online Store,Consumer,3,38.0,0.15,114,17.1,96.9,18.0,54,42.9,44.27
+ORD-0153,2025-06-14,2025-06,Q2,Alexandria,Alexandria,Office Supplies,Notebook Bundle,Online Store,Consumer,1,24.0,0.0,24,0.0,24.0,11.0,11,13.0,54.17
+ORD-0154,2025-06-14,2025-06,Q2,Canal & Upper Egypt,Asyut,Office Supplies,Ergonomic Chair,Retail Branch,Consumer,3,260.0,0.0,780,0.0,780.0,155.0,465,315.0,40.38
+ORD-0155,2025-06-16,2025-06,Q2,Canal & Upper Egypt,Suez,Electronics,USB-C Hub,Retail Branch,Consumer,4,55.0,0.05,220,11.0,209.0,29.0,116,93.0,44.5
+ORD-0156,2025-06-18,2025-06,Q2,Alexandria,Alexandria,Electronics,Laptop Stand,Retail Branch,Corporate,5,45.0,0.1,225,22.5,202.5,24.0,120,82.5,40.74
+ORD-0157,2025-06-18,2025-06,Q2,Canal & Upper Egypt,Luxor,Electronics,Wireless Mouse,Online Store,Small Business,6,32.0,0.0,192,0.0,192.0,16.0,96,96.0,50.0
+ORD-0158,2025-06-21,2025-06,Q2,Alexandria,Alexandria,Office Supplies,Desk Lamp,Mobile App,Consumer,2,42.0,0.0,84,0.0,84.0,21.0,42,42.0,50.0
+ORD-0159,2025-06-21,2025-06,Q2,Delta,Tanta,Home & Kitchen,Coffee Maker,Online Store,Consumer,3,110.0,0.0,330,0.0,330.0,62.0,186,144.0,43.64
+ORD-0160,2025-06-24,2025-06,Q2,Delta,Tanta,Home & Kitchen,Vacuum Cleaner,Online Store,Consumer,3,195.0,0.0,585,0.0,585.0,115.0,345,240.0,41.03
+ORD-0161,2025-06-25,2025-06,Q2,Alexandria,Alexandria,Accessories,Cable Organizer,Online Store,Consumer,2,19.0,0.1,38,3.8,34.2,8.0,16,18.2,53.22
+ORD-0162,2025-06-26,2025-06,Q2,Alexandria,Alexandria,Electronics,Laptop Stand,Retail Branch,Small Business,4,45.0,0.05,180,9.0,171.0,24.0,96,75.0,43.86
+ORD-0163,2025-06-27,2025-06,Q2,Greater Cairo,Cairo,Electronics,Mechanical Keyboard,Online Store,Corporate,7,89.0,0.05,623,31.15,591.85,48.0,336,255.85,43.23
+ORD-0164,2025-06-27,2025-06,Q2,Canal & Upper Egypt,Asyut,Electronics,Mechanical Keyboard,Mobile App,Consumer,2,89.0,0.0,178,0.0,178.0,48.0,96,82.0,46.07
+ORD-0165,2025-07-01,2025-07,Q3,Delta,Tanta,Home & Kitchen,Air Fryer,Retail Branch,Small Business,2,145.0,0.0,290,0.0,290.0,84.0,168,122.0,42.07
+ORD-0166,2025-07-04,2025-07,Q3,Greater Cairo,Cairo,Electronics,Wireless Mouse,Online Store,Consumer,2,32.0,0.15,64,9.6,54.4,16.0,32,22.4,41.18
+ORD-0167,2025-07-05,2025-07,Q3,Greater Cairo,Giza,Office Supplies,Whiteboard Set,Online Store,Corporate,7,65.0,0.15,455,68.25,386.75,34.0,238,148.75,38.46
+ORD-0168,2025-07-05,2025-07,Q3,Greater Cairo,Cairo,Accessories,Laptop Backpack,Mobile App,Consumer,3,68.0,0.0,204,0.0,204.0,36.0,108,96.0,47.06
+ORD-0169,2025-07-06,2025-07,Q3,Greater Cairo,Giza,Home & Kitchen,Blender Pro,Retail Branch,Consumer,1,78.0,0.15,78,11.7,66.3,43.0,43,23.3,35.14
+ORD-0170,2025-07-07,2025-07,Q3,Greater Cairo,Cairo,Electronics,USB-C Hub,Retail Branch,Consumer,4,55.0,0.15,220,33.0,187.0,29.0,116,71.0,37.97
+ORD-0171,2025-07-07,2025-07,Q3,Alexandria,Alexandria,Electronics,USB-C Hub,Retail Branch,Corporate,3,55.0,0.0,165,0.0,165.0,29.0,87,78.0,47.27
+ORD-0172,2025-07-11,2025-07,Q3,Greater Cairo,Cairo,Home & Kitchen,Coffee Maker,Online Store,Small Business,6,110.0,0.0,660,0.0,660.0,62.0,372,288.0,43.64
+ORD-0173,2025-07-13,2025-07,Q3,Alexandria,Alexandria,Electronics,Mechanical Keyboard,Retail Branch,Corporate,9,89.0,0.0,801,0.0,801.0,48.0,432,369.0,46.07
+ORD-0174,2025-07-13,2025-07,Q3,Greater Cairo,Cairo,Electronics,Wireless Mouse,Online Store,Corporate,10,32.0,0.0,320,0.0,320.0,16.0,160,160.0,50.0
+ORD-0175,2025-07-14,2025-07,Q3,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Retail Branch,Consumer,4,145.0,0.05,580,29.0,551.0,84.0,336,215.0,39.02
+ORD-0176,2025-07-14,2025-07,Q3,Alexandria,Alexandria,Electronics,Mechanical Keyboard,Retail Branch,Small Business,4,89.0,0.15,356,53.4,302.6,48.0,192,110.6,36.55
+ORD-0177,2025-07-15,2025-07,Q3,Alexandria,Alexandria,Office Supplies,Desk Lamp,Online Store,Small Business,4,42.0,0.0,168,0.0,168.0,21.0,84,84.0,50.0
+ORD-0178,2025-07-15,2025-07,Q3,Delta,Mansoura,Office Supplies,Notebook Bundle,Mobile App,Small Business,5,24.0,0.05,120,6.0,114.0,11.0,55,59.0,51.75
+ORD-0179,2025-07-16,2025-07,Q3,Alexandria,Alexandria,Electronics,Laptop Stand,Retail Branch,Consumer,4,45.0,0.0,180,0.0,180.0,24.0,96,84.0,46.67
+ORD-0180,2025-07-17,2025-07,Q3,Alexandria,Alexandria,Electronics,Wireless Mouse,Mobile App,Corporate,3,32.0,0.1,96,9.6,86.4,16.0,48,38.4,44.44
+ORD-0181,2025-07-19,2025-07,Q3,Greater Cairo,Cairo,Home & Kitchen,Blender Pro,Online Store,Consumer,4,78.0,0.05,312,15.6,296.4,43.0,172,124.4,41.97
+ORD-0182,2025-07-21,2025-07,Q3,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Online Store,Small Business,6,145.0,0.15,870,130.5,739.5,84.0,504,235.5,31.85
+ORD-0183,2025-07-22,2025-07,Q3,Delta,Mansoura,Home & Kitchen,Air Fryer,Online Store,Consumer,4,145.0,0.0,580,0.0,580.0,84.0,336,244.0,42.07
+ORD-0184,2025-07-23,2025-07,Q3,Greater Cairo,Cairo,Accessories,Cable Organizer,Mobile App,Consumer,2,19.0,0.05,38,1.9,36.1,8.0,16,20.1,55.68
+ORD-0185,2025-07-23,2025-07,Q3,Canal & Upper Egypt,Asyut,Electronics,Wireless Mouse,Online Store,Corporate,8,32.0,0.0,256,0.0,256.0,16.0,128,128.0,50.0
+ORD-0186,2025-07-24,2025-07,Q3,Alexandria,Alexandria,Office Supplies,Notebook Bundle,Retail Branch,Small Business,4,24.0,0.1,96,9.6,86.4,11.0,44,42.4,49.07
+ORD-0187,2025-07-25,2025-07,Q3,Alexandria,Alexandria,Accessories,Phone Tripod,Retail Branch,Small Business,3,38.0,0.05,114,5.7,108.3,18.0,54,54.3,50.14
+ORD-0188,2025-07-25,2025-07,Q3,Delta,Tanta,Electronics,Wireless Mouse,Retail Branch,Consumer,1,32.0,0.05,32,1.6,30.4,16.0,16,14.4,47.37
+ORD-0189,2025-07-25,2025-07,Q3,Delta,Mansoura,Accessories,Cable Organizer,Mobile App,Consumer,2,19.0,0.0,38,0.0,38.0,8.0,16,22.0,57.89
+ORD-0190,2025-07-29,2025-07,Q3,Canal & Upper Egypt,Asyut,Electronics,Wireless Mouse,Mobile App,Small Business,3,32.0,0.0,96,0.0,96.0,16.0,48,48.0,50.0
+ORD-0191,2025-07-30,2025-07,Q3,Canal & Upper Egypt,Suez,Office Supplies,Whiteboard Set,Online Store,Small Business,6,65.0,0.05,390,19.5,370.5,34.0,204,166.5,44.94
+ORD-0192,2025-07-31,2025-07,Q3,Greater Cairo,Giza,Accessories,Cable Organizer,Online Store,Small Business,6,19.0,0.05,114,5.7,108.3,8.0,48,60.3,55.68
+ORD-0193,2025-07-31,2025-07,Q3,Greater Cairo,Giza,Accessories,Cable Organizer,Online Store,Consumer,1,19.0,0.0,19,0.0,19.0,8.0,8,11.0,57.89
+ORD-0194,2025-08-01,2025-08,Q3,Greater Cairo,Giza,Home & Kitchen,Air Fryer,Retail Branch,Small Business,4,145.0,0.0,580,0.0,580.0,84.0,336,244.0,42.07
+ORD-0195,2025-08-03,2025-08,Q3,Greater Cairo,Cairo,Home & Kitchen,Air Fryer,Retail Branch,Consumer,4,145.0,0.1,580,58.0,522.0,84.0,336,186.0,35.63
+ORD-0196,2025-08-03,2025-08,Q3,Greater Cairo,Giza,Electronics,USB-C Hub,Retail Branch,Consumer,4,55.0,0.0,220,0.0,220.0,29.0,116,104.0,47.27
+ORD-0197,2025-08-05,2025-08,Q3,Greater Cairo,Giza,Accessories,Cable Organizer,Retail Branch,Small Business,4,19.0,0.05,76,3.8,72.2,8.0,32,40.2,55.68
+ORD-0198,2025-08-05,2025-08,Q3,Alexandria,Alexandria,Home & Kitchen,Vacuum Cleaner,Online Store,Consumer,2,195.0,0.1,390,39.0,351.0,115.0,230,121.0,34.47
+ORD-0199,2025-08-06,2025-08,Q3,Alexandria,Alexandria,Office Supplies,Ergonomic Chair,Mobile App,Consumer,4,260.0,0.05,1040,52.0,988.0,155.0,620,368.0,37.25
+ORD-0200,2025-08-08,2025-08,Q3,Alexandria,Alexandria,Electronics,Wireless Mouse,Online Store,Small Business,3,32.0,0.0,96,0.0,96.0,16.0,48,48.0,50.0
+ORD-0201,2025-08-11,2025-08,Q3,Greater Cairo,Giza,Office Supplies,Desk Lamp,Online Store,Small Business,4,42.0,0.0,168,0.0,168.0,21.0,84,84.0,50.0
+ORD-0202,2025-08-11,2025-08,Q3,Greater Cairo,Cairo,Accessories,Insulated Bottle,Retail Branch,Consumer,1,28.0,0.1,28,2.8,25.2,13.0,13,12.2,48.41
+ORD-0203,2025-08-13,2025-08,Q3,Delta,Tanta,Electronics,Laptop Stand,Online Store,Consumer,3,45.0,0.05,135,6.75,128.25,24.0,72,56.25,43.86
+ORD-0204,2025-08-13,2025-08,Q3,Canal & Upper Egypt,Luxor,Electronics,Wireless Mouse,Retail Branch,Consumer,2,32.0,0.05,64,3.2,60.8,16.0,32,28.8,47.37
+ORD-0205,2025-08-17,2025-08,Q3,Delta,Tanta,Home & Kitchen,Vacuum Cleaner,Retail Branch,Small Business,3,195.0,0.0,585,0.0,585.0,115.0,345,240.0,41.03
+ORD-0206,2025-08-19,2025-08,Q3,Greater Cairo,Cairo,Home & Kitchen,Coffee Maker,Retail Branch,Small Business,3,110.0,0.0,330,0.0,330.0,62.0,186,144.0,43.64
+ORD-0207,2025-08-20,2025-08,Q3,Alexandria,Alexandria,Accessories,Laptop Backpack,Online Store,Consumer,1,68.0,0.05,68,3.4,64.6,36.0,36,28.6,44.27
+ORD-0208,2025-08-21,2025-08,Q3,Greater Cairo,Giza,Home & Kitchen,Blender Pro,Online Store,Corporate,11,78.0,0.0,858,0.0,858.0,43.0,473,385.0,44.87
+ORD-0209,2025-08-25,2025-08,Q3,Canal & Upper Egypt,Asyut,Home & Kitchen,Air Fryer,Retail Branch,Corporate,5,145.0,0.0,725,0.0,725.0,84.0,420,305.0,42.07
+ORD-0210,2025-08-25,2025-08,Q3,Alexandria,Alexandria,Electronics,Wireless Mouse,Online Store,Corporate,9,32.0,0.0,288,0.0,288.0,16.0,144,144.0,50.0
+ORD-0211,2025-08-26,2025-08,Q3,Delta,Mansoura,Accessories,Cable Organizer,Retail Branch,Small Business,2,19.0,0.05,38,1.9,36.1,8.0,16,20.1,55.68
+ORD-0212,2025-08-27,2025-08,Q3,Canal & Upper Egypt,Asyut,Office Supplies,Notebook Bundle,Mobile App,Consumer,2,24.0,0.05,48,2.4,45.6,11.0,22,23.6,51.75
+ORD-0213,2025-08-27,2025-08,Q3,Greater Cairo,Cairo,Electronics,USB-C Hub,Online Store,Consumer,1,55.0,0.05,55,2.75,52.25,29.0,29,23.25,44.5
+ORD-0214,2025-08-27,2025-08,Q3,Greater Cairo,Cairo,Office Supplies,Whiteboard Set,Retail Branch,Corporate,11,65.0,0.0,715,0.0,715.0,34.0,374,341.0,47.69
+ORD-0215,2025-08-27,2025-08,Q3,Delta,Mansoura,Office Supplies,Ergonomic Chair,Mobile App,Small Business,4,260.0,0.05,1040,52.0,988.0,155.0,620,368.0,37.25
+ORD-0216,2025-08-28,2025-08,Q3,Greater Cairo,Cairo,Accessories,Laptop Backpack,Mobile App,Consumer,1,68.0,0.05,68,3.4,64.6,36.0,36,28.6,44.27
+ORD-0217,2025-08-28,2025-08,Q3,Delta,Tanta,Accessories,Cable Organizer,Mobile App,Consumer,4,19.0,0.05,76,3.8,72.2,8.0,32,40.2,55.68
+ORD-0218,2025-08-29,2025-08,Q3,Greater Cairo,Giza,Accessories,Laptop Backpack,Online Store,Consumer,2,68.0,0.05,136,6.8,129.2,36.0,72,57.2,44.27
+ORD-0219,2025-08-29,2025-08,Q3,Canal & Upper Egypt,Luxor,Home & Kitchen,Blender Pro,Retail Branch,Corporate,6,78.0,0.1,468,46.8,421.2,43.0,258,163.2,38.75
+ORD-0220,2025-08-30,2025-08,Q3,Canal & Upper Egypt,Suez,Electronics,Mechanical Keyboard,Online Store,Small Business,6,89.0,0.15,534,80.1,453.9,48.0,288,165.9,36.55
+ORD-0221,2025-08-31,2025-08,Q3,Alexandria,Alexandria,Office Supplies,Desk Lamp,Mobile App,Consumer,3,42.0,0.0,126,0.0,126.0,21.0,63,63.0,50.0
+ORD-0222,2025-09-01,2025-09,Q3,Alexandria,Alexandria,Electronics,Laptop Stand,Retail Branch,Corporate,9,45.0,0.05,405,20.25,384.75,24.0,216,168.75,43.86
+ORD-0223,2025-09-01,2025-09,Q3,Delta,Tanta,Office Supplies,Desk Lamp,Online Store,Consumer,1,42.0,0.1,42,4.2,37.8,21.0,21,16.8,44.44
+ORD-0224,2025-09-01,2025-09,Q3,Alexandria,Alexandria,Office Supplies,Notebook Bundle,Retail Branch,Small Business,5,24.0,0.0,120,0.0,120.0,11.0,55,65.0,54.17
+ORD-0225,2025-09-02,2025-09,Q3,Alexandria,Alexandria,Home & Kitchen,Blender Pro,Online Store,Consumer,3,78.0,0.05,234,11.7,222.3,43.0,129,93.3,41.97
+ORD-0226,2025-09-03,2025-09,Q3,Greater Cairo,Giza,Electronics,Laptop Stand,Online Store,Small Business,2,45.0,0.0,90,0.0,90.0,24.0,48,42.0,46.67
+ORD-0227,2025-09-05,2025-09,Q3,Greater Cairo,Cairo,Electronics,USB-C Hub,Retail Branch,Small Business,3,55.0,0.1,165,16.5,148.5,29.0,87,61.5,41.41
+ORD-0228,2025-09-05,2025-09,Q3,Alexandria,Alexandria,Electronics,Laptop Stand,Retail Branch,Consumer,3,45.0,0.1,135,13.5,121.5,24.0,72,49.5,40.74
+ORD-0229,2025-09-08,2025-09,Q3,Alexandria,Alexandria,Home & Kitchen,Coffee Maker,Online Store,Consumer,2,110.0,0.15,220,33.0,187.0,62.0,124,63.0,33.69
+ORD-0230,2025-09-09,2025-09,Q3,Delta,Mansoura,Home & Kitchen,Vacuum Cleaner,Retail Branch,Consumer,3,195.0,0.05,585,29.25,555.75,115.0,345,210.75,37.92
+ORD-0231,2025-09-09,2025-09,Q3,Greater Cairo,Cairo,Office Supplies,Notebook Bundle,Retail Branch,Small Business,5,24.0,0.1,120,12.0,108.0,11.0,55,53.0,49.07
+ORD-0232,2025-09-10,2025-09,Q3,Alexandria,Alexandria,Electronics,Laptop Stand,Online Store,Consumer,4,45.0,0.0,180,0.0,180.0,24.0,96,84.0,46.67
+ORD-0233,2025-09-10,2025-09,Q3,Greater Cairo,Giza,Office Supplies,Ergonomic Chair,Retail Branch,Consumer,4,260.0,0.05,1040,52.0,988.0,155.0,620,368.0,37.25
+ORD-0234,2025-09-10,2025-09,Q3,Delta,Mansoura,Electronics,Wireless Mouse,Mobile App,Consumer,4,32.0,0.0,128,0.0,128.0,16.0,64,64.0,50.0
+ORD-0235,2025-09-11,2025-09,Q3,Alexandria,Alexandria,Electronics,USB-C Hub,Online Store,Corporate,6,55.0,0.05,330,16.5,313.5,29.0,174,139.5,44.5
+ORD-0236,2025-09-11,2025-09,Q3,Greater Cairo,Cairo,Home & Kitchen,Vacuum Cleaner,Retail Branch,Corporate,11,195.0,0.1,2145,214.5,1930.5,115.0,1265,665.5,34.47
+ORD-0237,2025-09-11,2025-09,Q3,Greater Cairo,Giza,Accessories,Phone Tripod,Online Store,Corporate,6,38.0,0.0,228,0.0,228.0,18.0,108,120.0,52.63
+ORD-0238,2025-09-13,2025-09,Q3,Greater Cairo,Giza,Office Supplies,Notebook Bundle,Online Store,Consumer,3,24.0,0.0,72,0.0,72.0,11.0,33,39.0,54.17
+ORD-0239,2025-09-13,2025-09,Q3,Alexandria,Alexandria,Accessories,Cable Organizer,Online Store,Consumer,3,19.0,0.05,57,2.85,54.15,8.0,24,30.15,55.68
+ORD-0240,2025-09-13,2025-09,Q3,Greater Cairo,Cairo,Electronics,Mechanical Keyboard,Mobile App,Corporate,11,89.0,0.1,979,97.9,881.1,48.0,528,353.1,40.07
+ORD-0241,2025-09-14,2025-09,Q3,Delta,Tanta,Electronics,Wireless Mouse,Online Store,Consumer,2,32.0,0.0,64,0.0,64.0,16.0,32,32.0,50.0
+ORD-0242,2025-09-14,2025-09,Q3,Delta,Mansoura,Electronics,USB-C Hub,Online Store,Consumer,3,55.0,0.0,165,0.0,165.0,29.0,87,78.0,47.27
+ORD-0243,2025-09-14,2025-09,Q3,Greater Cairo,Cairo,Home & Kitchen,Coffee Maker,Retail Branch,Consumer,2,110.0,0.1,220,22.0,198.0,62.0,124,74.0,37.37
+ORD-0244,2025-09-14,2025-09,Q3,Canal & Upper Egypt,Suez,Office Supplies,Whiteboard Set,Online Store,Corporate,5,65.0,0.15,325,48.75,276.25,34.0,170,106.25,38.46
+ORD-0245,2025-09-15,2025-09,Q3,Alexandria,Alexandria,Home & Kitchen,Coffee Maker,Mobile App,Small Business,5,110.0,0.05,550,27.5,522.5,62.0,310,212.5,40.67
+ORD-0246,2025-09-16,2025-09,Q3,Greater Cairo,Cairo,Home & Kitchen,Blender Pro,Mobile App,Consumer,1,78.0,0.05,78,3.9,74.1,43.0,43,31.1,41.97
+ORD-0247,2025-09-18,2025-09,Q3,Greater Cairo,Giza,Office Supplies,Notebook Bundle,Retail Branch,Small Business,4,24.0,0.05,96,4.8,91.2,11.0,44,47.2,51.75
+ORD-0248,2025-09-20,2025-09,Q3,Alexandria,Alexandria,Electronics,Laptop Stand,Online Store,Consumer,4,45.0,0.1,180,18.0,162.0,24.0,96,66.0,40.74
+ORD-0249,2025-09-21,2025-09,Q3,Greater Cairo,Cairo,Accessories,Insulated Bottle,Retail Branch,Corporate,4,28.0,0.0,112,0.0,112.0,13.0,52,60.0,53.57
+ORD-0250,2025-09-21,2025-09,Q3,Alexandria,Alexandria,Office Supplies,Ergonomic Chair,Online Store,Consumer,4,260.0,0.0,1040,0.0,1040.0,155.0,620,420.0,40.38
+ORD-0251,2025-09-23,2025-09,Q3,Greater Cairo,Cairo,Electronics,Mechanical Keyboard,Mobile App,Small Business,5,89.0,0.0,445,0.0,445.0,48.0,240,205.0,46.07
+ORD-0252,2025-09-26,2025-09,Q3,Delta,Mansoura,Electronics,Wireless Mouse,Mobile App,Corporate,10,32.0,0.05,320,16.0,304.0,16.0,160,144.0,47.37
+ORD-0253,2025-09-27,2025-09,Q3,Canal & Upper Egypt,Luxor,Home & Kitchen,Blender Pro,Mobile App,Consumer,3,78.0,0.05,234,11.7,222.3,43.0,129,93.3,41.97
+ORD-0254,2025-09-28,2025-09,Q3,Greater Cairo,Giza,Office Supplies,Desk Lamp,Online Store,Consumer,4,42.0,0.05,168,8.4,159.6,21.0,84,75.6,47.37
+ORD-0255,2025-09-28,2025-09,Q3,Greater Cairo,Giza,Electronics,Laptop Stand,Retail Branch,Small Business,4,45.0,0.0,180,0.0,180.0,24.0,96,84.0,46.67
+ORD-0256,2025-09-28,2025-09,Q3,Delta,Tanta,Accessories,Insulated Bottle,Online Store,Consumer,3,28.0,0.0,84,0.0,84.0,13.0,39,45.0,53.57
+ORD-0257,2025-10-01,2025-10,Q4,Canal & Upper Egypt,Suez,Electronics,Laptop Stand,Retail Branch,Small Business,5,45.0,0.0,225,0.0,225.0,24.0,120,105.0,46.67
+ORD-0258,2025-10-06,2025-10,Q4,Canal & Upper Egypt,Suez,Accessories,Phone Tripod,Mobile App,Consumer,2,38.0,0.05,76,3.8,72.2,18.0,36,36.2,50.14
+ORD-0259,2025-10-09,2025-10,Q4,Delta,Tanta,Electronics,Laptop Stand,Online Store,Consumer,2,45.0,0.05,90,4.5,85.5,24.0,48,37.5,43.86
+ORD-0260,2025-10-09,2025-10,Q4,Alexandria,Alexandria,Electronics,Mechanical Keyboard,Retail Branch,Consumer,3,89.0,0.0,267,0.0,267.0,48.0,144,123.0,46.07
+ORD-0261,2025-10-10,2025-10,Q4,Delta,Tanta,Accessories,Insulated Bottle,Online Store,Corporate,11,28.0,0.1,308,30.8,277.2,13.0,143,134.2,48.41
+ORD-0262,2025-10-12,2025-10,Q4,Greater Cairo,Giza,Electronics,Wireless Mouse,Online Store,Small Business,2,32.0,0.0,64,0.0,64.0,16.0,32,32.0,50.0
+ORD-0263,2025-10-12,2025-10,Q4,Greater Cairo,Cairo,Office Supplies,Ergonomic Chair,Retail Branch,Consumer,4,260.0,0.0,1040,0.0,1040.0,155.0,620,420.0,40.38
+ORD-0264,2025-10-13,2025-10,Q4,Canal & Upper Egypt,Suez,Accessories,Cable Organizer,Mobile App,Corporate,8,19.0,0.1,152,15.2,136.8,8.0,64,72.8,53.22
+ORD-0265,2025-10-13,2025-10,Q4,Delta,Tanta,Accessories,Phone Tripod,Retail Branch,Consumer,1,38.0,0.15,38,5.7,32.3,18.0,18,14.3,44.27
+ORD-0266,2025-10-14,2025-10,Q4,Alexandria,Alexandria,Electronics,USB-C Hub,Retail Branch,Corporate,10,55.0,0.05,550,27.5,522.5,29.0,290,232.5,44.5
+ORD-0267,2025-10-15,2025-10,Q4,Delta,Tanta,Home & Kitchen,Coffee Maker,Retail Branch,Consumer,2,110.0,0.05,220,11.0,209.0,62.0,124,85.0,40.67
+ORD-0268,2025-10-15,2025-10,Q4,Delta,Tanta,Electronics,Mechanical Keyboard,Online Store,Consumer,1,89.0,0.1,89,8.9,80.1,48.0,48,32.1,40.07
+ORD-0269,2025-10-16,2025-10,Q4,Greater Cairo,Cairo,Electronics,Wireless Mouse,Mobile App,Consumer,1,32.0,0.0,32,0.0,32.0,16.0,16,16.0,50.0
+ORD-0270,2025-10-17,2025-10,Q4,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Online Store,Small Business,2,145.0,0.05,290,14.5,275.5,84.0,168,107.5,39.02
+ORD-0271,2025-10-17,2025-10,Q4,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Online Store,Small Business,3,145.0,0.1,435,43.5,391.5,84.0,252,139.5,35.63
+ORD-0272,2025-10-17,2025-10,Q4,Canal & Upper Egypt,Suez,Office Supplies,Ergonomic Chair,Retail Branch,Consumer,1,260.0,0.0,260,0.0,260.0,155.0,155,105.0,40.38
+ORD-0273,2025-10-18,2025-10,Q4,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Retail Branch,Small Business,5,145.0,0.0,725,0.0,725.0,84.0,420,305.0,42.07
+ORD-0274,2025-10-20,2025-10,Q4,Delta,Tanta,Office Supplies,Ergonomic Chair,Online Store,Consumer,3,260.0,0.05,780,39.0,741.0,155.0,465,276.0,37.25
+ORD-0275,2025-10-21,2025-10,Q4,Alexandria,Alexandria,Electronics,Mechanical Keyboard,Online Store,Small Business,6,89.0,0.0,534,0.0,534.0,48.0,288,246.0,46.07
+ORD-0276,2025-10-21,2025-10,Q4,Alexandria,Alexandria,Home & Kitchen,Blender Pro,Retail Branch,Consumer,4,78.0,0.0,312,0.0,312.0,43.0,172,140.0,44.87
+ORD-0277,2025-10-21,2025-10,Q4,Delta,Mansoura,Accessories,Insulated Bottle,Online Store,Consumer,1,28.0,0.0,28,0.0,28.0,13.0,13,15.0,53.57
+ORD-0278,2025-10-21,2025-10,Q4,Delta,Mansoura,Electronics,USB-C Hub,Mobile App,Corporate,11,55.0,0.0,605,0.0,605.0,29.0,319,286.0,47.27
+ORD-0279,2025-10-22,2025-10,Q4,Greater Cairo,Cairo,Office Supplies,Ergonomic Chair,Online Store,Consumer,3,260.0,0.0,780,0.0,780.0,155.0,465,315.0,40.38
+ORD-0280,2025-10-23,2025-10,Q4,Canal & Upper Egypt,Luxor,Office Supplies,Ergonomic Chair,Online Store,Consumer,1,260.0,0.1,260,26.0,234.0,155.0,155,79.0,33.76
+ORD-0281,2025-10-24,2025-10,Q4,Delta,Tanta,Accessories,Cable Organizer,Online Store,Small Business,6,19.0,0.05,114,5.7,108.3,8.0,48,60.3,55.68
+ORD-0282,2025-10-24,2025-10,Q4,Canal & Upper Egypt,Suez,Office Supplies,Notebook Bundle,Online Store,Consumer,3,24.0,0.0,72,0.0,72.0,11.0,33,39.0,54.17
+ORD-0283,2025-10-26,2025-10,Q4,Greater Cairo,Giza,Electronics,USB-C Hub,Online Store,Consumer,1,55.0,0.0,55,0.0,55.0,29.0,29,26.0,47.27
+ORD-0284,2025-10-26,2025-10,Q4,Greater Cairo,Cairo,Home & Kitchen,Coffee Maker,Mobile App,Corporate,11,110.0,0.0,1210,0.0,1210.0,62.0,682,528.0,43.64
+ORD-0285,2025-10-29,2025-10,Q4,Alexandria,Alexandria,Accessories,Phone Tripod,Retail Branch,Consumer,3,38.0,0.0,114,0.0,114.0,18.0,54,60.0,52.63
+ORD-0286,2025-10-30,2025-10,Q4,Canal & Upper Egypt,Luxor,Accessories,Laptop Backpack,Online Store,Consumer,4,68.0,0.1,272,27.2,244.8,36.0,144,100.8,41.18
+ORD-0287,2025-11-02,2025-11,Q4,Greater Cairo,Giza,Electronics,Laptop Stand,Online Store,Corporate,6,45.0,0.05,270,13.5,256.5,24.0,144,112.5,43.86
+ORD-0288,2025-11-03,2025-11,Q4,Greater Cairo,Giza,Office Supplies,Desk Lamp,Mobile App,Consumer,2,42.0,0.1,84,8.4,75.6,21.0,42,33.6,44.44
+ORD-0289,2025-11-04,2025-11,Q4,Delta,Mansoura,Electronics,Laptop Stand,Retail Branch,Consumer,4,45.0,0.1,180,18.0,162.0,24.0,96,66.0,40.74
+ORD-0290,2025-11-06,2025-11,Q4,Greater Cairo,Giza,Electronics,Wireless Mouse,Mobile App,Consumer,1,32.0,0.15,32,4.8,27.2,16.0,16,11.2,41.18
+ORD-0291,2025-11-08,2025-11,Q4,Canal & Upper Egypt,Suez,Office Supplies,Ergonomic Chair,Mobile App,Small Business,6,260.0,0.15,1560,234.0,1326.0,155.0,930,396.0,29.86
+ORD-0292,2025-11-08,2025-11,Q4,Delta,Mansoura,Home & Kitchen,Blender Pro,Online Store,Corporate,11,78.0,0.15,858,128.7,729.3,43.0,473,256.3,35.14
+ORD-0293,2025-11-08,2025-11,Q4,Alexandria,Alexandria,Office Supplies,Desk Lamp,Online Store,Small Business,5,42.0,0.1,210,21.0,189.0,21.0,105,84.0,44.44
+ORD-0294,2025-11-09,2025-11,Q4,Delta,Mansoura,Home & Kitchen,Air Fryer,Retail Branch,Consumer,2,145.0,0.15,290,43.5,246.5,84.0,168,78.5,31.85
+ORD-0295,2025-11-10,2025-11,Q4,Canal & Upper Egypt,Luxor,Electronics,Wireless Mouse,Online Store,Small Business,6,32.0,0.05,192,9.6,182.4,16.0,96,86.4,47.37
+ORD-0296,2025-11-13,2025-11,Q4,Greater Cairo,Cairo,Home & Kitchen,Blender Pro,Retail Branch,Consumer,1,78.0,0.05,78,3.9,74.1,43.0,43,31.1,41.97
+ORD-0297,2025-11-14,2025-11,Q4,Canal & Upper Egypt,Asyut,Accessories,Insulated Bottle,Online Store,Consumer,2,28.0,0.1,56,5.6,50.4,13.0,26,24.4,48.41
+ORD-0298,2025-11-14,2025-11,Q4,Delta,Tanta,Electronics,USB-C Hub,Online Store,Consumer,1,55.0,0.15,55,8.25,46.75,29.0,29,17.75,37.97
+ORD-0299,2025-11-14,2025-11,Q4,Alexandria,Alexandria,Electronics,USB-C Hub,Retail Branch,Consumer,1,55.0,0.05,55,2.75,52.25,29.0,29,23.25,44.5
+ORD-0300,2025-11-15,2025-11,Q4,Delta,Tanta,Electronics,Mechanical Keyboard,Mobile App,Consumer,4,89.0,0.15,356,53.4,302.6,48.0,192,110.6,36.55
+ORD-0301,2025-11-16,2025-11,Q4,Delta,Tanta,Accessories,Laptop Backpack,Online Store,Consumer,1,68.0,0.2,68,13.6,54.4,36.0,36,18.4,33.82
+ORD-0302,2025-11-17,2025-11,Q4,Greater Cairo,Giza,Office Supplies,Ergonomic Chair,Retail Branch,Small Business,6,260.0,0.1,1560,156.0,1404.0,155.0,930,474.0,33.76
+ORD-0303,2025-11-18,2025-11,Q4,Delta,Tanta,Home & Kitchen,Blender Pro,Retail Branch,Small Business,2,78.0,0.2,156,31.2,124.8,43.0,86,38.8,31.09
+ORD-0304,2025-11-19,2025-11,Q4,Greater Cairo,Giza,Office Supplies,Ergonomic Chair,Retail Branch,Consumer,1,260.0,0.15,260,39.0,221.0,155.0,155,66.0,29.86
+ORD-0305,2025-11-19,2025-11,Q4,Alexandria,Alexandria,Electronics,Wireless Mouse,Online Store,Consumer,3,32.0,0.2,96,19.2,76.8,16.0,48,28.8,37.5
+ORD-0306,2025-11-20,2025-11,Q4,Greater Cairo,Cairo,Accessories,Cable Organizer,Online Store,Small Business,4,19.0,0.15,76,11.4,64.6,8.0,32,32.6,50.46
+ORD-0307,2025-11-20,2025-11,Q4,Greater Cairo,Cairo,Home & Kitchen,Vacuum Cleaner,Mobile App,Corporate,6,195.0,0.05,1170,58.5,1111.5,115.0,690,421.5,37.92
+ORD-0308,2025-11-22,2025-11,Q4,Alexandria,Alexandria,Electronics,USB-C Hub,Online Store,Corporate,3,55.0,0.05,165,8.25,156.75,29.0,87,69.75,44.5
+ORD-0309,2025-11-23,2025-11,Q4,Alexandria,Alexandria,Accessories,Laptop Backpack,Mobile App,Consumer,3,68.0,0.05,204,10.2,193.8,36.0,108,85.8,44.27
+ORD-0310,2025-11-24,2025-11,Q4,Alexandria,Alexandria,Electronics,USB-C Hub,Online Store,Consumer,4,55.0,0.1,220,22.0,198.0,29.0,116,82.0,41.41
+ORD-0311,2025-11-25,2025-11,Q4,Greater Cairo,Cairo,Electronics,USB-C Hub,Retail Branch,Consumer,2,55.0,0.05,110,5.5,104.5,29.0,58,46.5,44.5
+ORD-0312,2025-11-26,2025-11,Q4,Delta,Mansoura,Office Supplies,Notebook Bundle,Mobile App,Corporate,3,24.0,0.1,72,7.2,64.8,11.0,33,31.8,49.07
+ORD-0313,2025-11-26,2025-11,Q4,Greater Cairo,Cairo,Office Supplies,Notebook Bundle,Mobile App,Corporate,3,24.0,0.05,72,3.6,68.4,11.0,33,35.4,51.75
+ORD-0314,2025-11-26,2025-11,Q4,Alexandria,Alexandria,Home & Kitchen,Blender Pro,Mobile App,Small Business,5,78.0,0.2,390,78.0,312.0,43.0,215,97.0,31.09
+ORD-0315,2025-11-27,2025-11,Q4,Greater Cairo,Giza,Electronics,Wireless Mouse,Retail Branch,Consumer,4,32.0,0.05,128,6.4,121.6,16.0,64,57.6,47.37
+ORD-0316,2025-11-27,2025-11,Q4,Greater Cairo,Cairo,Office Supplies,Whiteboard Set,Retail Branch,Small Business,3,65.0,0.1,195,19.5,175.5,34.0,102,73.5,41.88
+ORD-0317,2025-11-27,2025-11,Q4,Delta,Mansoura,Electronics,Wireless Mouse,Online Store,Consumer,1,32.0,0.05,32,1.6,30.4,16.0,16,14.4,47.37
+ORD-0318,2025-11-28,2025-11,Q4,Greater Cairo,Cairo,Electronics,USB-C Hub,Online Store,Consumer,2,55.0,0.05,110,5.5,104.5,29.0,58,46.5,44.5
+ORD-0319,2025-11-28,2025-11,Q4,Alexandria,Alexandria,Electronics,USB-C Hub,Mobile App,Consumer,1,55.0,0.1,55,5.5,49.5,29.0,29,20.5,41.41
+ORD-0320,2025-11-29,2025-11,Q4,Alexandria,Alexandria,Home & Kitchen,Coffee Maker,Online Store,Small Business,3,110.0,0.15,330,49.5,280.5,62.0,186,94.5,33.69
+ORD-0321,2025-12-01,2025-12,Q4,Delta,Mansoura,Office Supplies,Ergonomic Chair,Mobile App,Consumer,2,260.0,0.05,520,26.0,494.0,155.0,310,184.0,37.25
+ORD-0322,2025-12-04,2025-12,Q4,Greater Cairo,Giza,Home & Kitchen,Vacuum Cleaner,Online Store,Small Business,4,195.0,0.15,780,117.0,663.0,115.0,460,203.0,30.62
+ORD-0323,2025-12-04,2025-12,Q4,Canal & Upper Egypt,Asyut,Accessories,Phone Tripod,Online Store,Small Business,6,38.0,0.1,228,22.8,205.2,18.0,108,97.2,47.37
+ORD-0324,2025-12-04,2025-12,Q4,Canal & Upper Egypt,Luxor,Home & Kitchen,Blender Pro,Online Store,Small Business,6,78.0,0.15,468,70.2,397.8,43.0,258,139.8,35.14
+ORD-0325,2025-12-05,2025-12,Q4,Alexandria,Alexandria,Electronics,Laptop Stand,Mobile App,Corporate,5,45.0,0.15,225,33.75,191.25,24.0,120,71.25,37.25
+ORD-0326,2025-12-05,2025-12,Q4,Alexandria,Alexandria,Home & Kitchen,Blender Pro,Online Store,Consumer,3,78.0,0.2,234,46.8,187.2,43.0,129,58.2,31.09
+ORD-0327,2025-12-06,2025-12,Q4,Greater Cairo,Cairo,Home & Kitchen,Air Fryer,Online Store,Consumer,1,145.0,0.1,145,14.5,130.5,84.0,84,46.5,35.63
+ORD-0328,2025-12-07,2025-12,Q4,Alexandria,Alexandria,Home & Kitchen,Vacuum Cleaner,Mobile App,Consumer,3,195.0,0.1,585,58.5,526.5,115.0,345,181.5,34.47
+ORD-0329,2025-12-08,2025-12,Q4,Canal & Upper Egypt,Suez,Electronics,Mechanical Keyboard,Online Store,Consumer,2,89.0,0.15,178,26.7,151.3,48.0,96,55.3,36.55
+ORD-0330,2025-12-08,2025-12,Q4,Delta,Tanta,Office Supplies,Whiteboard Set,Mobile App,Corporate,7,65.0,0.15,455,68.25,386.75,34.0,238,148.75,38.46
+ORD-0331,2025-12-09,2025-12,Q4,Greater Cairo,Cairo,Electronics,USB-C Hub,Retail Branch,Consumer,1,55.0,0.05,55,2.75,52.25,29.0,29,23.25,44.5
+ORD-0332,2025-12-11,2025-12,Q4,Delta,Mansoura,Home & Kitchen,Blender Pro,Online Store,Consumer,2,78.0,0.1,156,15.6,140.4,43.0,86,54.4,38.75
+ORD-0333,2025-12-11,2025-12,Q4,Delta,Mansoura,Office Supplies,Ergonomic Chair,Online Store,Consumer,1,260.0,0.05,260,13.0,247.0,155.0,155,92.0,37.25
+ORD-0334,2025-12-12,2025-12,Q4,Delta,Tanta,Electronics,Laptop Stand,Retail Branch,Small Business,3,45.0,0.15,135,20.25,114.75,24.0,72,42.75,37.25
+ORD-0335,2025-12-13,2025-12,Q4,Alexandria,Alexandria,Office Supplies,Whiteboard Set,Retail Branch,Consumer,1,65.0,0.15,65,9.75,55.25,34.0,34,21.25,38.46
+ORD-0336,2025-12-13,2025-12,Q4,Greater Cairo,Cairo,Home & Kitchen,Coffee Maker,Retail Branch,Consumer,4,110.0,0.1,440,44.0,396.0,62.0,248,148.0,37.37
+ORD-0337,2025-12-13,2025-12,Q4,Greater Cairo,Cairo,Home & Kitchen,Air Fryer,Online Store,Small Business,4,145.0,0.15,580,87.0,493.0,84.0,336,157.0,31.85
+ORD-0338,2025-12-15,2025-12,Q4,Canal & Upper Egypt,Suez,Home & Kitchen,Blender Pro,Retail Branch,Corporate,11,78.0,0.1,858,85.8,772.2,43.0,473,299.2,38.75
+ORD-0339,2025-12-15,2025-12,Q4,Greater Cairo,Cairo,Accessories,Phone Tripod,Online Store,Corporate,3,38.0,0.1,114,11.4,102.6,18.0,54,48.6,47.37
+ORD-0340,2025-12-15,2025-12,Q4,Greater Cairo,Cairo,Office Supplies,Notebook Bundle,Mobile App,Consumer,1,24.0,0.15,24,3.6,20.4,11.0,11,9.4,46.08
+ORD-0341,2025-12-15,2025-12,Q4,Greater Cairo,Giza,Home & Kitchen,Air Fryer,Online Store,Consumer,2,145.0,0.1,290,29.0,261.0,84.0,168,93.0,35.63
+ORD-0342,2025-12-16,2025-12,Q4,Greater Cairo,Giza,Home & Kitchen,Air Fryer,Online Store,Small Business,6,145.0,0.15,870,130.5,739.5,84.0,504,235.5,31.85
+ORD-0343,2025-12-16,2025-12,Q4,Greater Cairo,Giza,Accessories,Insulated Bottle,Online Store,Corporate,9,28.0,0.2,252,50.4,201.6,13.0,117,84.6,41.96
+ORD-0344,2025-12-17,2025-12,Q4,Alexandria,Alexandria,Electronics,Mechanical Keyboard,Mobile App,Consumer,1,89.0,0.15,89,13.35,75.65,48.0,48,27.65,36.55
+ORD-0345,2025-12-18,2025-12,Q4,Canal & Upper Egypt,Asyut,Electronics,Laptop Stand,Online Store,Small Business,6,45.0,0.1,270,27.0,243.0,24.0,144,99.0,40.74
+ORD-0346,2025-12-18,2025-12,Q4,Alexandria,Alexandria,Electronics,Laptop Stand,Online Store,Consumer,1,45.0,0.05,45,2.25,42.75,24.0,24,18.75,43.86
+ORD-0347,2025-12-21,2025-12,Q4,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Retail Branch,Consumer,3,145.0,0.1,435,43.5,391.5,84.0,252,139.5,35.63
+ORD-0348,2025-12-21,2025-12,Q4,Greater Cairo,Cairo,Office Supplies,Desk Lamp,Online Store,Small Business,3,42.0,0.15,126,18.9,107.1,21.0,63,44.1,41.18
+ORD-0349,2025-12-22,2025-12,Q4,Alexandria,Alexandria,Office Supplies,Ergonomic Chair,Online Store,Small Business,4,260.0,0.1,1040,104.0,936.0,155.0,620,316.0,33.76
+ORD-0350,2025-12-24,2025-12,Q4,Canal & Upper Egypt,Luxor,Electronics,Mechanical Keyboard,Online Store,Corporate,8,89.0,0.1,712,71.2,640.8,48.0,384,256.8,40.07
+ORD-0351,2025-12-25,2025-12,Q4,Greater Cairo,Cairo,Electronics,USB-C Hub,Online Store,Small Business,3,55.0,0.15,165,24.75,140.25,29.0,87,53.25,37.97
+ORD-0352,2025-12-27,2025-12,Q4,Greater Cairo,Giza,Home & Kitchen,Coffee Maker,Mobile App,Consumer,3,110.0,0.1,330,33.0,297.0,62.0,186,111.0,37.37
+ORD-0353,2025-12-28,2025-12,Q4,Alexandria,Alexandria,Home & Kitchen,Vacuum Cleaner,Online Store,Consumer,4,195.0,0.2,780,156.0,624.0,115.0,460,164.0,26.28
+ORD-0354,2025-12-28,2025-12,Q4,Delta,Mansoura,Home & Kitchen,Vacuum Cleaner,Retail Branch,Corporate,3,195.0,0.1,585,58.5,526.5,115.0,345,181.5,34.47
+ORD-0355,2025-12-30,2025-12,Q4,Greater Cairo,Cairo,Home & Kitchen,Vacuum Cleaner,Retail Branch,Consumer,2,195.0,0.15,390,58.5,331.5,115.0,230,101.5,30.62
+ORD-0356,2025-12-30,2025-12,Q4,Greater Cairo,Cairo,Office Supplies,Notebook Bundle,Retail Branch,Small Business,2,24.0,0.1,48,4.8,43.2,11.0,22,21.2,49.07
+ORD-0357,2025-12-30,2025-12,Q4,Delta,Tanta,Electronics,Wireless Mouse,Retail Branch,Consumer,4,32.0,0.1,128,12.8,115.2,16.0,64,51.2,44.44
+ORD-0358,2025-12-31,2025-12,Q4,Alexandria,Alexandria,Home & Kitchen,Air Fryer,Online Store,Small Business,5,145.0,0.1,725,72.5,652.5,84.0,420,232.5,35.63
+ORD-0359,2025-12-31,2025-12,Q4,Alexandria,Alexandria,Home & Kitchen,Coffee Maker,Online Store,Consumer,2,110.0,0.15,220,33.0,187.0,62.0,124,63.0,33.69
+ORD-0360,2025-12-31,2025-12,Q4,Alexandria,Alexandria,Electronics,Wireless Mouse,Retail Branch,Consumer,2,32.0,0.2,64,12.8,51.2,16.0,32,19.2,37.5
